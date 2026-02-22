@@ -7,9 +7,8 @@ import random
 from mediapipe.tasks import python
 from mediapipe.tasks.python import vision
 
-# --- Initialization ---
 pygame.init()
-WIDTH, HEIGHT = 800, 400
+WIDTH, HEIGHT = 800, 800
 screen = pygame.display.set_mode((WIDTH, HEIGHT))
 pygame.display.set_caption("Hand-Track Dino")
 clock = pygame.time.Clock()
@@ -18,11 +17,12 @@ GROUND_Y = 350
 # --- Assets ---
 try:
     dino_img = pygame.image.load('dino.png').convert_alpha()
-    dino_img = pygame.transform.scale(dino_img, (44, 48))
+    dino_img = pygame.transform.scale(dino_img, (40, 48))
     cactus_img = pygame.image.load('cactus.png').convert_alpha()
     cactus_img = pygame.transform.scale(cactus_img, (30, 50))
     # Note: Scaled background to screen size for better visuals
-    background_img = pygame.image.load('backgroundd.jpg').convert()
+    background_img = pygame.image.load('backgroundd'
+    '.jpg').convert()
     background_img = pygame.transform.scale(background_img, (WIDTH, HEIGHT))
     use_graphics = True
 except:
